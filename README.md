@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Lokeshwaran R.K | **Reg. No.:** | 26012995|
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
